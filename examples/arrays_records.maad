@@ -35,8 +35,8 @@ routine main() : integer is
 
     print sensor.sensor_id // 1
     print sensor.points[1].reading // 25.5
-    print sensor.raw_matrix[1][2] // 20 (second element of the first row)
-    print sensor.raw_matrix[2][1] // 40 (first element of the second row)
+    print sensor.raw_matrix[1][2] // 20
+    print sensor.raw_matrix[2][1] // 40
 
     sensor.points[2].reading := 27.0
     sensor.raw_matrix[1][3] := 99

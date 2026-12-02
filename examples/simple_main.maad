@@ -1,7 +1,6 @@
-var n is 10         // type: integer
+var n is 10         // integer
 
 routine main(scale : real) : integer is
-    n := n * scale  // real → integer
-    print n
+    n := n * scale  // real -> integer
     return 0
 end

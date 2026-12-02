@@ -1,3 +1,4 @@
+routine Second(n : integer)
 routine First() is
     Second(20)
 end

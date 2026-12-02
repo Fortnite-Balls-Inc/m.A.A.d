@@ -1,0 +1,13 @@
+var t is true
+var f is false
+
+routine main(i : integer) : integer is
+    var r : boolean 
+    for b in 1..i loop
+        r := t xor r
+    end
+    print r // prints whether i odd
+
+    print (t xor false) and (not f) // true
+    return r
+end
