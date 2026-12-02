@@ -1,4 +1,4 @@
-// Use --ast to inspect the source AST before optimizations.
+// Use ast to inspect the source AST before optimizations.
 routine main(): integer is
     var unused is 10 * 10
     var x is 7

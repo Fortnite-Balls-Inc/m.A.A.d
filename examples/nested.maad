@@ -1,0 +1,58 @@
+type Metadata is record
+    var level   : integer
+    var active  : boolean
+end
+
+type Tag is record
+    var id      : integer
+    var weight  : real
+end
+
+type Item is record
+    var code    : integer
+    var tags    : array[] Tag // Array of records
+    var scores  : array[] real // Array of primitives
+end
+
+type Node is record
+    var node_id : integer
+    var items   : array[] Item
+    var meta    : Metadata // Nested record
+end
+
+routine main() : integer is
+    var tags_arr : array[2] Tag
+    tags_arr[1] := new Tag(id is 10, weight is 1.5)
+    tags_arr[2] := new Tag(id is 20, weight is 2.5)
+
+    var scores_arr : array[2] real
+    scores_arr[1] := 95.5
+    scores_arr[2] := 88.0
+
+    var it is new Item(code is 101)
+    it.tags := tags_arr
+    it.scores := scores_arr
+
+    var items_arr : array[1] Item
+    items_arr[1] := it
+
+    var root is new Node(
+            node_id is 1,
+            items is items_arr,
+            meta is new Metadata(level is 3, active is true))
+
+    print root.node_id // 1
+    print root.meta.active // true
+    print root.items[1].code // 101
+    print root.items[1].tags[1].weight // 1.5
+    print root.items[1].scores[2] // 88.0
+
+    root.items[1].tags[2].weight := 3.0
+    print root.items[1].tags[2].weight // 3.0
+    
+    for t in root.items[1].tags reverse loop
+        print t.id, t.weight // 20 3.0 10 1.5
+    end
+
+    return 0
+end

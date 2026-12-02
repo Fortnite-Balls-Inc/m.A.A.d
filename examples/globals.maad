@@ -1,8 +1,8 @@
-var counter : integer is 0
+var counter is 0
 
 routine GetCurrentTotal() : integer => counter + 10
 
-var total : integer is GetCurrentTotal()
+var total is GetCurrentTotal()
 
 routine Increment() is
     counter := counter + 1

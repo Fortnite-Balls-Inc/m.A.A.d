@@ -55,6 +55,20 @@ _**Prerequisites**: all necessary steps from the **Compiling from Source** stage
 
 # Run a program
 ./maad run <source>.maad <starting-routine> [<arg_1> ... <arg_N>]
+
+###### ADVANCED OPTIONS: ######
+
+# Print stream of tokens
+./maad lexer <source>.maad
+
+# Print abstract syntax tree
+./maad ast <source>.maad
+
+# Print result of semantic analysis
+./maad analysis <source>.maad
+
+# Print optimized abstract syntax tree
+./maad optimize <source>.maad
 ```
 
 **Examples**:
@@ -85,6 +99,20 @@ _**Prerequisites**: all necessary steps from the **Compiling from Source** stage
 
 # Run a program
 .\maad.cmd run <source>.maad <starting-routine> [<arg_1> ... <arg_N>]
+
+###### ADVANCED OPTIONS: ######
+
+# Print stream of tokens
+.\maad.cmd lexer <source>.maad
+
+# Print abstract syntax tree
+.\maad.cmd ast <source>.maad
+
+# Print result of semantic analysis
+.\maad.cmd analysis <source>.maad
+
+# Print optimized abstract syntax tree
+.\maad.cmd optimize <source>.maad
 ```
 
 **Examples**:
